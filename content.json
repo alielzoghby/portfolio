@@ -117,18 +117,20 @@
       "tag": "Retail / Angular",
       "layout": "card",
       "dates": "Jul 2025 - Oct 2025",
-      "body": "Invoicing, order processing, inventory and a dashboard for sales, debts and outstanding payments, with warehouse auditing and supplier restocking. I led the frontend and wrote the Node and MySQL side with it.",
+      "body": "Invoicing, order processing, inventory and a dashboard for sales, debts and outstanding payments, with warehouse auditing and supplier restocking. I led the frontend and wrote the API behind it: Express and Prisma on PostgreSQL, JWT auth, Zod validation, and order totals calculated server-side with tax, vouchers and tips.",
       "stack": [
         "Angular",
         "RxJS",
         "Node.js",
-        "MySQL"
+        "Express",
+        "Prisma",
+        "PostgreSQL"
       ],
       "foot": {
         "label": "Source on GitHub",
         "url": "https://github.com/alielzoghby/POS-System"
       },
-      "cv_line": "Invoicing, order processing, inventory and a sales dashboard; I led the frontend and wrote the Node API behind it."
+      "cv_line": "Invoicing, order processing, inventory and a sales dashboard; I led the frontend and wrote the Express and Prisma API behind it."
     },
     {
       "title": "AI Text",

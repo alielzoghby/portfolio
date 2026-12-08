@@ -46,10 +46,10 @@ function foot(f) {
 }
 
 function projectCard(p, i) {
-  const cls = p.layout === "wide" ? "card card--wide" : p.layout === "full" ? "card card--full" : "card";
+  const cls = p.layout === "wide" ? "card card--wide" : p.layout === "half" ? "card card--half" : p.layout === "full" ? "card card--full" : "card";
   const head = `      <article class="${cls}" data-reveal style="--i:${i}">
 ${cardTop(p, i)}`;
-  if (p.layout === "full") {
+  if (p.layout === "full" || p.layout === "half") {
     return `${head}
         <div class="card__split">
           <div>
@@ -70,6 +70,10 @@ ${chips(p)}
         <div class="card__foot">${foot(p.foot)}</div>
       </article>`;
 }
+
+const NUM_WORDS = { 1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten" };
+
+const workNote = `      <p class="section__note">${NUM_WORDS[projects.length] || projects.length} builds I can walk you through, from the data model to the focus ring. No percentages, no adjectives I can't defend.</p>`;
 
 const workBlock = `    <div class="work-grid">
 ${projects.map(projectCard).join("\n\n")}
@@ -150,6 +154,7 @@ let html = readFileSync(join(root, "index.html"), "utf8");
 const before = html;
 html = replaceRegion(html, "hero-lede", metaBlock);
 html = replaceRegion(html, "hero-meta", heroMeta);
+html = replaceRegion(html, "work-note", workNote);
 html = replaceRegion(html, "work", workBlock);
 html = replaceRegion(html, "experience", experienceBlock);
 html = replaceRegion(html, "toolkit", toolkitBlock);
@@ -206,7 +211,7 @@ const projectCv = (p) => `      <article class="proj">
           ${p.dates ? `<p class="mono">${esc(p.dates)}</p>` : ""}
         </div>
         <p class="proj__stack mono">${p.stack.map(esc).join(" · ")}</p>
-        <p class="proj__body">${esc(plain(p.body))}</p>
+        <p class="proj__body">${esc(plain(p.cv_line || p.body))}</p>
       </article>`;
 
 const skillCv = (g) => `      <div class="skill">
@@ -231,11 +236,11 @@ ${fonts}
 html,body{ margin:0; padding:0 }
 body{
   background:var(--paper); color:var(--ink); font-family:var(--sans);
-  font-size:9.6pt; line-height:1.5; -webkit-font-smoothing:antialiased;
+  font-size:9.5pt; line-height:1.44; -webkit-font-smoothing:antialiased;
 }
 .sheet{ width:210mm; min-height:297mm; padding:14mm 15mm 12mm; position:relative }
 .mono{ font-family:var(--mono); font-size:7.2pt; letter-spacing:.13em; text-transform:uppercase; color:var(--muted); margin:0 }
-header{ border-bottom:1.5px solid var(--ink); padding-bottom:7mm; margin-bottom:7mm; position:relative }
+header{ border-bottom:1.5px solid var(--ink); padding-bottom:6mm; margin-bottom:5.5mm; position:relative }
 header::after{ content:""; position:absolute; left:0; bottom:-1.5px; width:34mm; height:3px; background:var(--accent) }
 h1{ font-size:30pt; font-weight:600; letter-spacing:-.035em; line-height:1; margin:0 }
 h1 em{ font-family:var(--serif); font-style:italic; font-weight:400; letter-spacing:-.01em }
@@ -247,32 +252,32 @@ h1 em{ font-family:var(--serif); font-style:italic; font-weight:400; letter-spac
 .contact{ margin-top:3.6mm; display:flex; flex-wrap:wrap; gap:4mm 6mm }
 .contact span{ font-family:var(--mono); font-size:7.6pt; letter-spacing:.06em; text-transform:none; color:var(--muted) }
 .contact span b{ color:var(--ink); font-weight:400 }
-.summary{ font-size:10.2pt; line-height:1.55; max-width:100%; margin:0 0 8mm; letter-spacing:-.005em }
-h2{ display:flex; align-items:baseline; gap:8px; margin:0 0 4mm; font-size:12.5pt; font-weight:600; letter-spacing:-.02em }
+.summary{ font-size:10pt; line-height:1.5; max-width:100%; margin:0 0 6mm; letter-spacing:-.005em }
+h2{ display:flex; align-items:baseline; gap:8px; margin:0 0 3.2mm; font-size:12.5pt; font-weight:600; letter-spacing:-.02em }
 h2 .num{ font-family:var(--mono); font-size:7.2pt; letter-spacing:.13em; color:var(--accent); font-weight:400 }
 h2::after{ content:""; flex:1; height:1px; background:var(--rule); transform:translateY(-3px) }
-section{ margin-bottom:8mm }
+section{ margin-bottom:4.2mm }
 .job,.proj{ break-inside:avoid; page-break-inside:avoid }
 .job{ padding-top:3.6mm; border-top:1px solid var(--rule-2) }
 .job:first-of-type{ padding-top:0; border-top:0 }
-.job + .job{ margin-top:4.2mm }
+.job + .job{ margin-top:3.4mm }
 .job__head{ display:flex; justify-content:space-between; align-items:baseline; gap:12px }
 .job h3{ margin:0; font-size:10.8pt; font-weight:600; letter-spacing:-.015em }
 .job__org{ margin:1mm 0 0; font-size:9pt; color:var(--muted) }
-.job ul{ margin:2.4mm 0 0; padding:0; list-style:none; display:grid; gap:1.5mm }
-.job li{ position:relative; padding-left:5mm; color:#3b3831; line-height:1.45 }
+.job ul{ margin:1.8mm 0 0; padding:0; list-style:none; display:grid; gap:1.2mm }
+.job li{ position:relative; padding-left:5mm; color:#3b3831; line-height:1.4 }
 .job li::before{ content:""; position:absolute; left:0; top:.62em; width:2.6mm; height:1px; background:var(--accent) }
-.proj{ padding-top:3.4mm; border-top:1px solid var(--rule-2) }
+.proj{ padding-top:2.6mm; border-top:1px solid var(--rule-2) }
 .proj:first-of-type{ padding-top:0; border-top:0 }
-.proj + .proj{ margin-top:3.6mm }
-.proj__stack{ margin:1.1mm 0 1.6mm; letter-spacing:.08em }
-.proj__body{ margin:0; color:#3b3831; line-height:1.45 }
+.proj + .proj{ margin-top:2mm }
+.proj__stack{ margin:0.8mm 0 1.1mm; letter-spacing:.07em }
+.proj__body{ margin:0; color:#3b3831; line-height:1.38 }
 .proj__link{ color:var(--accent); text-decoration:none; font-size:9pt }
-.grid{ display:grid; grid-template-columns:1fr 1fr; gap:8mm 10mm }
-.skill{ margin-bottom:3mm }
+.grid{ display:grid; grid-template-columns:1fr 1fr; gap:5mm 10mm }
+.skill{ margin-bottom:1.8mm }
 .skill__label{ margin-bottom:1mm; color:var(--ink); letter-spacing:.14em }
-.skill p{ margin:0; color:#3b3831; line-height:1.45 }
-.edu-item{ margin-bottom:3.4mm }
+.skill p{ margin:0; color:#3b3831; line-height:1.4 }
+.edu-item{ margin-bottom:2.6mm }
 .edu-item h3{ margin:0; font-size:10pt; font-weight:600; letter-spacing:-.01em }
 .edu-item p{ margin:.8mm 0 0; color:var(--muted); line-height:1.4 }
 footer{ margin-top:auto; padding-top:6mm; border-top:1px solid var(--rule-2); display:flex; justify-content:space-between }
