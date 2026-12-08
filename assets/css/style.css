@@ -484,6 +484,7 @@ em {
   transition: transform 0.5s var(--ease), border-color 0.4s var(--ease), box-shadow 0.5s var(--ease);
 }
 .card--wide { grid-column: span 3; }
+.card--half { grid-column: span 4; }
 .card--full { grid-column: span 6; }
 .card__split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: start; }
 .card__aside { display: flex; flex-direction: column; gap: 18px; }
@@ -704,6 +705,7 @@ em {
 /* responsive */
 @media (max-width: 1080px) {
   .card, .card--wide { grid-column: span 3; }
+  .card--half { grid-column: span 6; }
   .card--full { grid-column: span 6; }
 .card--full { grid-column: span 6; }
 .card__split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: start; }
@@ -721,7 +723,7 @@ em {
   .hero { padding-top: 104px; }
   .hero__canvas { opacity: 0.7; mask-image: radial-gradient(80% 52% at 50% 30%, #000 0%, #000 40%, transparent 74%); }
   .work-grid { grid-template-columns: 1fr; }
-  .card, .card--wide, .card--full { grid-column: span 1; }
+  .card, .card--wide, .card--half, .card--full { grid-column: span 1; }
   .card__split { grid-template-columns: 1fr; gap: 18px; }
   .role { grid-template-columns: 1fr; gap: 14px; padding: 28px 0; }
   .toolkit__group { grid-template-columns: 1fr; gap: 14px; }

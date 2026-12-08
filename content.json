@@ -74,6 +74,25 @@
       ],
       "foot": {
         "label": "Built end to end"
+      },
+      "cv_line": "Storefront and back office in React and TypeScript, with operations run from a Telegram bot on Cloudflare Workers, D1 and R2."
+    },
+    {
+      "title": "File Explorer",
+      "tag": "Product / Frontend",
+      "layout": "wide",
+      "dates": "Apr 2026 - May 2026",
+      "body": "A browser file manager on Next.js 16 and Redux Toolkit: directory tree, breadcrumbs, rename on F2, multi-select, live search, a built-in text editor, and a mobile drawer. Every action goes through one slice and its selectors, so the grid, list and sidebar views stay in step.",
+      "cv_line": "Browser file manager on Next.js 16 and Redux Toolkit: directory tree, inline rename, multi-select, live search and a built-in editor.",
+      "stack": [
+        "Next.js 16",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "TypeScript"
+      ],
+      "foot": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/alielzoghby/file-system-application"
       }
     },
     {
@@ -90,7 +109,8 @@
       ],
       "foot": {
         "label": "Built end to end"
-      }
+      },
+      "cv_line": "Expenses, dues and collections for residential buildings: a React web app and an Expo client on one Worker API."
     },
     {
       "title": "Point of Sale",
@@ -107,6 +127,25 @@
       "foot": {
         "label": "Source on GitHub",
         "url": "https://github.com/alielzoghby/POS-System"
+      },
+      "cv_line": "Invoicing, order processing, inventory and a sales dashboard; I led the frontend and wrote the Node API behind it."
+    },
+    {
+      "title": "AI Text",
+      "tag": "Tooling / AI",
+      "layout": "card",
+      "dates": "Jan 2026 - Dec 2026",
+      "body": "An Express service that fixes and improves text through OpenRouter: grammar, punctuation, and four tones from professional to casual. The provider sits behind a single call, so swapping a retired model is one file, and validation, error handling and a health check went in with the first commit.",
+      "cv_line": "Express service that fixes and improves text through OpenRouter, with four tones, input validation and a health check.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "OpenRouter",
+        "REST"
+      ],
+      "foot": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/alielzoghby/ai-text"
       }
     },
     {
@@ -124,12 +163,13 @@
       "foot": {
         "label": "Repository",
         "url": "https://github.com/MontaserHassan/school-management-system"
-      }
+      },
+      "cv_line": "Activity tracking, teacher reporting and progress monitoring for a French school group, built with WCAG practice from the first screen."
     },
     {
       "title": "RDIA, Saudi Arabia",
       "tag": "Government / Enterprise",
-      "layout": "full",
+      "layout": "half",
       "dates": "",
       "body": "An internal enterprise system for the Research, Development and Innovation Authority. Angular, a private repository, and the kind of workflow where a wrong click costs a department a week. Shipped with the team at Obeikan Digital Solutions.",
       "stack": [
@@ -139,7 +179,8 @@
       ],
       "foot": {
         "label": "Private build"
-      }
+      },
+      "cv_line": "Internal enterprise system for the Research, Development and Innovation Authority. Private build, shipped with the Obeikan team."
     }
   ],
   "skills": [
