@@ -4,7 +4,10 @@
   "version": "1.0.0",
   "description": "Portfolio site for Ali Darwish, senior frontend engineer.",
   "scripts": {
-    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --alias:three=./vendor/three.module.min.js --outfile=assets/js/app.js",
+    "content": "node build-content.mjs",
+    "content:check": "node build-content.mjs --check",
+    "cv": "node build-content.mjs && node build-cv.mjs",
+    "build": "node build-content.mjs && esbuild src/main.js --bundle --minify --format=iife --target=es2020 --alias:three=./vendor/three.module.min.js --outfile=assets/js/app.js",
     "dev": "esbuild src/main.js --bundle --format=iife --target=es2020 --alias:three=./vendor/three.module.min.js --outfile=assets/js/app.js --watch",
     "serve": "python3 -m http.server 8080"
   },

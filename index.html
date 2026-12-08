@@ -7,7 +7,7 @@
 <meta name="description" content="Ali Darwish is a senior frontend engineer in Cairo building enterprise interfaces with Angular, React and TypeScript." />
 <meta name="theme-color" content="#0b0b0c" />
 <meta property="og:title" content="Ali Darwish / Senior Frontend Engineer" />
-<meta property="og:description" content="Angular, React and TypeScript for enterprise platforms. Built with care for motion, accessibility and the last 200ms." />
+<meta property="og:description" content="Ali Darwish is a senior frontend engineer in Cairo building enterprise interfaces with Angular, React and TypeScript." />
 <meta property="og:type" content="website" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Cpath d='M9 22 L16 9 L23 22' stroke='%23d8ff3e' stroke-width='2.4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E" />
 <link rel="stylesheet" href="assets/css/fonts.css" />
@@ -63,18 +63,22 @@
         <span class="line"><span style="--d:0">I build interfaces</span></span>
         <span class="line"><span style="--d:1">that <em>feel alive</em>.</span></span>
       </h1>
-      <p class="hero__lede" data-reveal style="--i:3">
-        Senior frontend engineer, 3+ years shipping Angular and React for enterprise platforms.
-        I care about architecture, performance, and the last 200ms of a transition.
+  <!--#hero-lede-->
+    <p class="hero__lede" data-reveal style="--i:3">
+        Senior frontend engineer, 3+ years shipping Angular and React for enterprise platforms. I care about architecture, performance, and the last 200ms of a transition.
       </p>
+<!--/#hero-lede-->
       <div class="hero__actions" data-reveal style="--i:4">
         <a class="btn btn--primary" href="#work">See the work</a>
         <a class="btn" href="mailto:ali.sdarwish97@gmail.com">Email me</a>
+        <a class="btn" href="Ali-Darwish-CV.pdf" download>Download CV</a>
       </div>
+<!--#hero-meta-->
       <dl class="hero__meta" data-reveal style="--i:5">
         <div><dt>Now</dt><dd>Senior Frontend Engineer, Obeikan Digital Solutions</dd></div>
         <div><dt>Stack</dt><dd>Angular / React / TypeScript</dd></div>
       </dl>
+<!--/#hero-meta-->
     </div>
     <div class="hero__scroll" aria-hidden="true"><span>scroll</span><span class="hero__scroll-line"></span></div>
   </section>
@@ -93,9 +97,10 @@
       <p class="section__note">Five builds I can walk you through, from the data model to the focus ring. No percentages, no adjectives I can't defend.</p>
     </div>
 
+<!--#work-->
     <div class="work-grid">
       <article class="card card--wide" data-reveal style="--i:0">
-        <div class="card__top"><span class="mono card__index">01</span><span class="card__tag">Commerce / Full stack</span></div>
+        <div class="card__top"><span class="mono card__index">01</span><span class="card__meta"><span class="card__tag">Commerce / Full stack</span><span class="mono card__date">Aug 2026 - Sep 2026</span></span></div>
         <h3 class="card__title">LumoraHub</h3>
         <p class="card__body">A storefront and back office built in React and TypeScript, with a Telegram bot running operations. Orders, catalogue and image uploads live on Cloudflare Workers, D1 and R2, so there is no server to babysit and no dashboard to log into.</p>
         <ul class="chips"><li>React</li><li>TypeScript</li><li>Cloudflare Workers</li><li>D1 / R2</li><li>Telegram Bot API</li></ul>
@@ -103,7 +108,7 @@
       </article>
 
       <article class="card" data-reveal style="--i:1">
-        <div class="card__top"><span class="mono card__index">02</span><span class="card__tag">Product / Finance</span></div>
+        <div class="card__top"><span class="mono card__index">02</span><span class="card__meta"><span class="card__tag">Product / Finance</span><span class="mono card__date">Nov 2026 - Dec 2026</span></span></div>
         <h3 class="card__title">Building Finance</h3>
         <p class="card__body">Expenses, dues and collections for residential buildings: treasury, monthly closing, and each unit's share of the bill. A React web app and an Expo client on one Worker API.</p>
         <ul class="chips"><li>React</li><li>Expo</li><li>TypeScript</li><li>REST</li></ul>
@@ -111,7 +116,7 @@
       </article>
 
       <article class="card" data-reveal style="--i:2">
-        <div class="card__top"><span class="mono card__index">03</span><span class="card__tag">Retail / Angular</span></div>
+        <div class="card__top"><span class="mono card__index">03</span><span class="card__meta"><span class="card__tag">Retail / Angular</span><span class="mono card__date">Jul 2025 - Oct 2025</span></span></div>
         <h3 class="card__title">Point of Sale</h3>
         <p class="card__body">Invoicing, order processing, inventory and a dashboard for sales, debts and outstanding payments, with warehouse auditing and supplier restocking. I led the frontend and wrote the Node and MySQL side with it.</p>
         <ul class="chips"><li>Angular</li><li>RxJS</li><li>Node.js</li><li>MySQL</li></ul>
@@ -119,7 +124,7 @@
       </article>
 
       <article class="card" data-reveal style="--i:3">
-        <div class="card__top"><span class="mono card__index">04</span><span class="card__tag">Education / Accessibility</span></div>
+        <div class="card__top"><span class="mono card__index">04</span><span class="card__meta"><span class="card__tag">Education / Accessibility</span></span></div>
         <h3 class="card__title">School Management</h3>
         <p class="card__body">Activity tracking, teacher reporting, parent communication and progress monitoring for a French school group working with students with intellectual disabilities. Interfaces designed with WCAG practice from the first screen.</p>
         <ul class="chips"><li>Angular</li><li>Node.js</li><li>MongoDB</li><li>WCAG</li></ul>
@@ -127,19 +132,20 @@
       </article>
 
       <article class="card card--full" data-reveal style="--i:4">
-        <div class="card__top"><span class="mono card__index">05</span><span class="card__tag">Government / Enterprise</span></div>
+        <div class="card__top"><span class="mono card__index">05</span><span class="card__meta"><span class="card__tag">Government / Enterprise</span></span></div>
         <div class="card__split">
           <div>
             <h3 class="card__title">RDIA, Saudi Arabia</h3>
             <p class="card__body">An internal enterprise system for the Research, Development and Innovation Authority. Angular, a private repository, and the kind of workflow where a wrong click costs a department a week. Shipped with the team at Obeikan Digital Solutions.</p>
           </div>
           <div class="card__aside">
-            <ul class="chips"><li>Angular</li><li>TypeScript</li><li>Enterprise workflow</li></ul>
+        <ul class="chips chips--lg"><li>Angular</li><li>TypeScript</li><li>Enterprise workflow</li></ul>
             <div class="card__foot"><span class="mono">Private build</span></div>
           </div>
         </div>
       </article>
     </div>
+<!--/#work-->
   </section>
 
   <section class="section" id="experience">
@@ -149,6 +155,7 @@
       <p class="section__note">Obeikan Digital Solutions, Cairo. From junior on the Madar logistics platform to senior ownership of its frontend architecture.</p>
     </div>
 
+<!--#experience-->
     <ol class="timeline">
       <li class="role" data-reveal style="--i:0">
         <div class="role__side">
@@ -201,13 +208,14 @@
       <div>
         <p class="mono edu__label">Education</p>
         <p><strong>9-month professional diploma</strong>, Open Source Applications Development, Information Technology Institute (ITI), New Capital Branch.</p>
-        <p><strong>BSc Agricultural Engineering</strong>, Agricultural Machinery Department, Cairo University, 2020.</p>
+        <p><strong>BSc Agricultural Engineering</strong>, BSc Agricultural Engineering, Agricultural Machinery Department, Cairo University, 2020.</p>
       </div>
       <div>
         <p class="mono edu__label">Languages</p>
         <p>Arabic (native), English (professional).</p>
       </div>
     </div>
+<!--/#experience-->
   </section>
 
   <section class="section" id="toolkit">
@@ -215,6 +223,7 @@
       <p class="kicker">03 / Toolkit</p>
       <h2 class="section__title">What I <em>reach for</em>.</h2>
     </div>
+<!--#toolkit-->
     <div class="toolkit">
       <div class="toolkit__group" data-reveal style="--i:0">
         <p class="mono toolkit__label">Languages</p>
@@ -233,6 +242,7 @@
         <ul class="chips chips--lg"><li>Git / GitHub</li><li>Docker</li><li>AWS</li><li>Azure DevOps</li><li>CI/CD pipelines</li><li>Cloudflare Workers</li></ul>
       </div>
     </div>
+<!--/#toolkit-->
   </section>
 
   <section class="section section--about" id="about">
@@ -240,11 +250,13 @@
       <p class="kicker">04 / About</p>
       <div class="about__grid">
         <h2 class="about__title">I came to code through <em>machinery</em>.</h2>
+<!--#about-->
         <div class="about__body">
           <p>I studied agricultural engineering at Cairo University, then took ITI's nine month diploma in open source applications development. The part I kept coming back to was the interface: how a screen stops being a layout and starts feeling like a tool.</p>
           <p>Since 2023 I have worked on enterprise software where the users are staff, not shoppers. That teaches you things a pretty landing page never will: keyboard paths, honest loading states, empty states that tell you what to do next, and the timing on a modal that decides whether it feels instant or broken.</p>
           <p>Outside work I build products of my own, most recently a storefront run entirely from a Telegram bot. Motion and WebGL are the part of frontend I keep coming back to, and this page runs on a small shader I wrote for it.</p>
         </div>
+<!--/#about-->
       </div>
     </div>
   </section>
@@ -254,14 +266,17 @@
       <p class="kicker">05 / Contact</p>
       <h2 class="contact__title">Hiring, or need the thing <em>built</em>?</h2>
       <p class="contact__note">Email is fastest. I answer in a day, usually sooner.</p>
+<!--#contact-->
       <div class="contact__row">
         <a class="contact__mail" href="mailto:ali.sdarwish97@gmail.com">ali.sdarwish97@gmail.com</a>
         <button class="btn btn--ghost copy" id="copyEmail" type="button" data-email="ali.sdarwish97@gmail.com">Copy</button>
+        <a class="btn" href="Ali-Darwish-CV.pdf" download>Download CV</a>
       </div>
       <ul class="contact__links">
         <li><a href="https://www.linkedin.com/in/ali-sahmed/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a></li>
         <li><a href="https://github.com/alielzoghby" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a></li>
       </ul>
+<!--/#contact-->
     </div>
   </section>
 </main>

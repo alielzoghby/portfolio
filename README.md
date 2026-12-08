@@ -51,3 +51,33 @@ build-only and can be left out of the upload (keep `index.html`, `assets/`, `ven
 - Motion respects `prefers-reduced-motion`; the shader renders a single frame instead of looping.
 - Content comes from Ali's CV (FlowCV) and the projects he confirmed building. Improvement
   percentages were left out on his instruction, and his phone number is not published.
+
+## One source of truth
+
+`content.json` holds every fact the site and the CV share: name, headline, summary,
+skills, experience, projects (with dates, stack, description and links), education
+and languages. Nothing else is edited by hand.
+
+```bash
+node build-content.mjs    # content.json -> index.html (content between <!--#region--> markers)
+node build-cv.mjs         # content.json -> .build/cv.html -> Ali-Darwish-CV.pdf
+node build-content.mjs --check   # fails if index.html has drifted from content.json
+```
+
+`index.html` is generated. Edit `content.json`, rebuild, commit both. The page and
+`Ali-Darwish-CV.pdf` are rendered from the same file, so they cannot disagree.
+
+The CV is printed from `.build/cv.html` by headless Chrome, using the same self-hosted
+Inter Tight, Instrument Serif and JetBrains Mono as the site, on the site's light-theme
+paper colour. Keep it at two pages: A4, 15mm margins.
+
+## Layout
+
+| File | Role |
+| --- | --- |
+| `content.json` | the only place content lives |
+| `build-content.mjs` | renders `index.html` regions and the CV sheet |
+| `build-cv.mjs` | prints the sheet to `Ali-Darwish-CV.pdf` |
+| `index.html` | generated page (markers delimit the generated regions) |
+| `Ali-Darwish-CV.pdf` | generated, linked from the hero and the contact section |
+| `assets/`, `src/`, `vendor/` | styles, site script and the Three.js bundle |
