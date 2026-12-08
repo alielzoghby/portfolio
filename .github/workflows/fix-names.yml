@@ -1,0 +1,27 @@
+name: fix-names
+on:
+  push:
+    paths:
+      - .github/workflows/fix-names.yml
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore file names
+        run: |
+          shopt -s nullglob
+          for f in [0-9]*-*; do
+            [ -f "$f" ] || continue
+            case "$f" in
+              [0-9]*-cv-b64.txt) base64 -d "$f" > Ali-Darwish-CV.pdf && rm -f "$f" ;;
+              *) git mv -f "$f" "${f#*-}" ;;
+            esac
+          done
+          git config user.name "Ali Darwish"
+          git config user.email "ali.sdarwish97@gmail.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Restore file names and rebuild the CV"
+          git push origin HEAD:main
