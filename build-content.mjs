@@ -252,6 +252,7 @@ h1 em{ font-family:var(--serif); font-style:italic; font-weight:400; letter-spac
 .contact{ margin-top:3.6mm; display:flex; flex-wrap:wrap; gap:4mm 6mm }
 .contact span{ font-family:var(--mono); font-size:7.6pt; letter-spacing:.06em; text-transform:none; color:var(--muted) }
 .contact span b{ color:var(--ink); font-weight:400 }
+.contact a{ color:inherit; text-decoration:none }
 .summary{ font-size:10pt; line-height:1.5; max-width:100%; margin:0 0 6mm; letter-spacing:-.005em }
 h2{ display:flex; align-items:baseline; gap:8px; margin:0 0 3.2mm; font-size:12.5pt; font-weight:600; letter-spacing:-.02em }
 h2 .num{ font-family:var(--mono); font-size:7.2pt; letter-spacing:.13em; color:var(--accent); font-weight:400 }
@@ -294,10 +295,11 @@ footer span{ font-family:var(--mono); font-size:6.8pt; letter-spacing:.12em; tex
       <p class="mono">${esc(person.location)}</p>
     </div>
     <div class="contact">
-      <span><b>${person.email}</b></span>
-      <span>github.com/alielzoghby</span>
-      <span>linkedin.com/in/ali-sahmed</span>
-      <span>alielzoghby.github.io/portfolio</span>
+      <span><a href="tel:${person.phone_tel}"><b>${person.phone}</b></a></span>
+      <span><a href="mailto:${person.email}">${person.email}</a></span>
+      <span><a href="${person.links.github}">github.com/alielzoghby</a></span>
+      <span><a href="${person.links.linkedin}">linkedin.com/in/ali-sahmed</a></span>
+      <span><a href="${person.links.portfolio}">alielzoghby.github.io/portfolio</a></span>
     </div>
   </header>
 
