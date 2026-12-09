@@ -5,6 +5,8 @@
     "headline": "Senior Frontend Engineer",
     "location": "Cairo, Egypt",
     "email": "ali.sdarwish97@gmail.com",
+    "phone": "+20 112 610 8002",
+    "phone_tel": "+201126108002",
     "kicker": "Frontend engineer / Cairo, Egypt",
     "lede": "Senior frontend engineer, 3+ years shipping Angular and React for enterprise platforms. I care about architecture, performance, and the last 200ms of a transition.",
     "now": "Senior Frontend Engineer, Obeikan Digital Solutions",
@@ -73,7 +75,8 @@
         "Telegram Bot API"
       ],
       "foot": {
-        "label": "Built end to end"
+        "label": "Source on GitHub",
+        "url": "https://github.com/alielzoghby/branding-project"
       },
       "cv_line": "Storefront and back office in React and TypeScript, with operations run from a Telegram bot on Cloudflare Workers, D1 and R2."
     },
@@ -108,7 +111,8 @@
         "REST"
       ],
       "foot": {
-        "label": "Built end to end"
+        "label": "Source on GitHub",
+        "url": "https://github.com/alielzoghby/building-finance"
       },
       "cv_line": "Expenses, dues and collections for residential buildings: a React web app and an Expo client on one Worker API."
     },
